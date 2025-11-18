@@ -1,2 +1,2 @@
-# updated-dryer-kpi
-Werkstudent Project
+# dryer-kpi-dashboard
+Trial
